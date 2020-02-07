@@ -8,5 +8,5 @@
 - [grippy: Pure Python GRIB2 parsing](https://github.com/mpiannucci/grippy)
 
 ## Other
-- http://tuttlem.github.io/2016/04/06/packing-data-with-python.html
+- https://tuttlem.github.io/2016/04/06/packing-data-with-python.html
 
