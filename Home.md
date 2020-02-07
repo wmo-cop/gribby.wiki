@@ -4,7 +4,7 @@
 - [GRIB 3](https://www.wmo.int/pages/prog/www/ISS/Meetings/IPET-DRMM_Geneva2016/Documents/IPET-DRMM-IV_Doc2-3-1_GRIB3.pptx)
 - [ECMWF GRIB 2 documentation](https://apps.ecmwf.int/codes/grib/format/grib2/)
 ## Implementations
-- [pupygrib: pure Python implementation of GRIB1 anb GRIB2](https://gitlab.com/gorilladev/pupygrib)
+- [pupygrib: pure Python implementation of GRIB1 and GRIB2](https://gitlab.com/gorilladev/pupygrib)
 - [grippy: Pure Python GRIB2 parsing](https://github.com/mpiannucci/grippy)
 
 ## Other
